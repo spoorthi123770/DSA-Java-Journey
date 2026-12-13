@@ -32,6 +32,7 @@ My journey of learning Data structures and Algorithms using Java
 | [0085-maximal-rectangle](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0088-merge-sorted-array) |
 | [0090-subsets-ii](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0090-subsets-ii) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0118-pascals-triangle](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0118-pascals-triangle) |
 | [0135-candy](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0135-candy) |
 | [0152-maximum-product-subarray](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0152-maximum-product-subarray) |
@@ -72,6 +73,7 @@ My journey of learning Data structures and Algorithms using Java
 | [0037-sudoku-solver](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0037-sudoku-solver) |
 | [0073-set-matrix-zeroes](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0073-set-matrix-zeroes) |
 | [0076-minimum-window-substring](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0076-minimum-window-substring) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0142-linked-list-cycle-ii) |
@@ -93,6 +95,7 @@ My journey of learning Data structures and Algorithms using Java
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0053-maximum-subarray) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0169-majority-element](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0215-kth-largest-element-in-an-array) |
 | [0240-search-a-2d-matrix-ii](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0240-search-a-2d-matrix-ii) |
@@ -472,6 +475,7 @@ My journey of learning Data structures and Algorithms using Java
 | [0102-binary-tree-level-order-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0145-binary-tree-postorder-traversal) |
@@ -487,6 +491,7 @@ My journey of learning Data structures and Algorithms using Java
 | [0102-binary-tree-level-order-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0102-binary-tree-level-order-traversal) |
 | [0103-binary-tree-zigzag-level-order-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0103-binary-tree-zigzag-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0144-binary-tree-preorder-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/spoorthi123770/DSA-Java-Journey/tree/master/0145-binary-tree-postorder-traversal) |
